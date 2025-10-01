@@ -1,0 +1,55 @@
+:root {
+	--lime-50: #f7fee7;
+	--lime-100: #ecfccb;
+	--lime-200: #d9f99d;
+	--lime-300: #bef264;
+	--lime-400: #a3e635;
+	--lime-500: #84cc16;
+	--lime-600: #65a30d;
+	--lime-700: #4d7c0f;
+	--lime-800: #3f6212;
+	--lime-900: #365314;
+
+	--bg: #0b0f09;
+	--text: #e8f5e1;
+	--muted: #a6b79f;
+	--card: #121a10;
+	--accent: var(--lime-500);
+	--accent-600: var(--lime-600);
+}
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body {
+	margin: 0;
+	background: var(--bg);
+	color: var(--text);
+	font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+.btn {
+	background: var(--accent);
+	color: #0a0a0a;
+	border: none;
+	padding: 10px 14px;
+	border-radius: 10px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: transform .08s ease, background .2s ease;
+}
+.btn:hover { background: var(--accent-600); }
+.btn:active { transform: translateY(1px); }
+.btn.outline { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+.btn.outline.active { background: var(--accent); color: #0a0a0a; }
+.btn.danger { background: #ef4444; color: white; }
+.badge {
+	background: var(--accent);
+	color: #0a0a0a;
+	padding: 2px 8px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 700;
+}
+.muted { color: var(--muted); }
+
+
